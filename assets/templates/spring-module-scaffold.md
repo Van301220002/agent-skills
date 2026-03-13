@@ -1,0 +1,11 @@
+# Spring Module Scaffold (Khung module Spring)
+
+- controller/ (Lop controller)
+- service/ (Lop service)
+- repository/ (Lop repository)
+- domain/ (Mo hinh domain)
+- dto/ (Doi tuong truyen du lieu)
+- config/ (Cau hinh)
+- advice/ (Xu ly exception toan cuc)
+- test/unit/ (Kiem thu don vi)
+- test/integration/ (Kiem thu tich hop)

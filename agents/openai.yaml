@@ -1,0 +1,10 @@
+interface:
+  display_name: "VN Agent Skills Pack"
+  short_description: "System design, DB design, SQL, Java, Spring Boot skill pack"
+  default_prompt: "Select and apply the most relevant skill from this pack."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools: []

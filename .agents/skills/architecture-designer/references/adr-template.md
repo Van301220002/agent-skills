@@ -1,0 +1,10 @@
+# ADR Template (Mau ADR)
+
+## Title (Tieu de)
+## Status (Trang thai)
+## Context (Boi canh)
+## Decision (Quyet dinh)
+## Alternatives (Phuong an thay the)
+## Consequences (He qua)
+## Trade-offs (Danh doi)
+## Follow-up actions (Hanh dong tiep theo)
